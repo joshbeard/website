@@ -15,6 +15,14 @@ class: ascii-art
 
 Some software and tools I use regularly:
 
+```ascii-art-right
+.----------------.
+| $ whoami       |
+| josh           |
+| $ ▌            |
+'----------------'
+```
+
 * [Obsidian](https://obsidian.md/) for notes
 * [Cursor](https://cursor.com/) and [NeoVim](https://neovim.io/) for coding
 * [Raycast](https://www.raycast.com/) for launching, quick actions, general-purpose AI chats and workflows

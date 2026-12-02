@@ -1,7 +1,7 @@
 ---
 title: Josh Beard
 show_meta_title: false
-description: Josh Beard works on infrastructure, developer workflows, and software delivery systems
+description: Josh Beard's personal site, with notes, photos, and rides from Colorado, plus computers, music, homelab tinkering, and my professional work.
 layout: home
 permalink: /
 ---

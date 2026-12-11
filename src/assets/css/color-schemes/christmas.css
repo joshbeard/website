@@ -61,3 +61,60 @@
   --heading-h3: #c4d4a4;           /* Warm willow — apart from cranberry and mistletoe */
 }
 
+/* String of lights hanging off the main menu, or off the header on the home page,
+   which has no menu.
+   Base layer: wire, sockets, unlit bulbs. Two glow layers twinkle out of phase. */
+#menu_bar,
+html:has(#home) #header {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 12px;
+}
+
+#menu_bar::before,
+#menu_bar::after,
+#menu_bar ul::after,
+html:has(#home) #header::before,
+html:has(#home) #header::after,
+html:has(#home) #header h1::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 22px;
+  background-repeat: repeat-x;
+  background-position: 50% 0;
+  background-size: 96px 22px;
+  pointer-events: none;
+}
+
+#menu_bar::before,
+html:has(#home) #header::before {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'><path d='M0 1Q48 13 96 1' fill='none' stroke='%233d5444' stroke-width='1.2'/><g fill='%232c4434'><rect x='10.5' y='3.2' width='3' height='3' rx='.5'/><rect x='34.5' y='6.2' width='3' height='3' rx='.5'/><rect x='58.5' y='6.2' width='3' height='3' rx='.5'/><rect x='82.5' y='3.2' width='3' height='3' rx='.5'/></g><ellipse cx='12' cy='10.2' rx='2.6' ry='4' fill='%237a2a33'/><ellipse cx='36' cy='13.2' rx='2.6' ry='4' fill='%232f6a47'/><ellipse cx='60' cy='13.2' rx='2.6' ry='4' fill='%237a5a2e'/><ellipse cx='84' cy='10.2' rx='2.6' ry='4' fill='%2336597a'/></svg>");
+}
+
+#menu_bar::after,
+html:has(#home) #header::after {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'><circle cx='12' cy='10.2' r='6.5' fill='%23e8505f' fill-opacity='.22'/><circle cx='12' cy='10.2' r='4.2' fill='%23e8505f' fill-opacity='.35'/><ellipse cx='12' cy='10.2' rx='2.6' ry='4' fill='%23ff6b78'/><ellipse cx='11.2' cy='8.8' rx='.8' ry='1.4' fill='%23fff' fill-opacity='.55'/><circle cx='60' cy='13.2' r='6.5' fill='%23f2b65a' fill-opacity='.22'/><circle cx='60' cy='13.2' r='4.2' fill='%23f2b65a' fill-opacity='.35'/><ellipse cx='60' cy='13.2' rx='2.6' ry='4' fill='%23ffc870'/><ellipse cx='59.2' cy='11.8' rx='.8' ry='1.4' fill='%23fff' fill-opacity='.55'/></svg>");
+  animation: christmas-twinkle 2.6s ease-in-out infinite;
+}
+
+#menu_bar ul::after,
+html:has(#home) #header h1::after {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'><circle cx='36' cy='13.2' r='6.5' fill='%235fd08a' fill-opacity='.22'/><circle cx='36' cy='13.2' r='4.2' fill='%235fd08a' fill-opacity='.35'/><ellipse cx='36' cy='13.2' rx='2.6' ry='4' fill='%2372e69c'/><ellipse cx='35.2' cy='11.8' rx='.8' ry='1.4' fill='%23fff' fill-opacity='.55'/><circle cx='84' cy='10.2' r='6.5' fill='%236fb3e8' fill-opacity='.22'/><circle cx='84' cy='10.2' r='4.2' fill='%236fb3e8' fill-opacity='.35'/><ellipse cx='84' cy='10.2' rx='2.6' ry='4' fill='%2388c6f5'/><ellipse cx='83.2' cy='8.8' rx='.8' ry='1.4' fill='%23fff' fill-opacity='.55'/></svg>");
+  animation: christmas-twinkle 2.6s ease-in-out -1.3s infinite;
+}
+
+@keyframes christmas-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .15; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #menu_bar::after,
+  #menu_bar ul::after,
+  html:has(#home) #header::after,
+  html:has(#home) #header h1::after { animation: none; }
+}
+

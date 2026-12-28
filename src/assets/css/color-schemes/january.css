@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+
+  /* Backgrounds — charcoal, cooler than gel and warmer than ice */
+  --bg-primary: #1a1d22;
+  --bg-secondary: #22262e;
+  --bg-tertiary: #1e2229;
+  --bg-code: #20242c;
+
+  /* Text Colors — neutral so the accents can read */
+  --text-primary: #e2e4e8;
+  --text-secondary: #c4c8ce;
+  --text-muted: #8b919a;
+  --text-accent: #7ec8e8;
+
+  /* Accent Colors */
+  --accent-blue: #7ec8e8;          /* Title and links — ice */
+  --accent-purple: #9bb0e8;        /* Home / visited — periwinkle */
+  --accent-green: #f0e6d2;         /* Hover — warm cream */
+  --accent-cyan: var(--accent-blue);
+  --accent-pink: #9fd4c0;          /* Section titles — soft mint */
+  --accent-orange: #e2b57a;        /* Flags and warm marks — candle amber */
+
+  /* Syntax Highlighting Colors */
+  --syntax-keyword: #e2b57a;
+  --syntax-string: #f0e6d2;
+  --syntax-function: #9fd4c0;
+  --syntax-comment: #6d7680;
+  --syntax-number: #9bb0e8;
+
+  /* Border & UI Colors */
+  --border-subtle: #333842;
+  --border-default: #333842;
+  --border-accent: #4d6472;        /* Steel frame, quieter than cerulean */
+  --border-success: #4d6472;
+
+  /* Interactive States */
+  --hover-bg: #2c333d;
+  --active-bg: #181b20;
+  --focus-ring: #7ec8e8;
+
+  /* Photo Album Specific */
+  --album-shadow: #0e1014;
+  --album-overlay: rgba(0,0,0,0.7);
+  --album-title-overlay: rgba(0, 0, 0, 0.6);
+  --album-title-overlay-hover: rgba(0, 0, 0, 0.75);
+
+  /* Fonts */
+  --font-primary: system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace;
+  --font-display: "Play", Optima, "Hoefler Text", Baskerville, "Book Antiqua", Palatino, serif;
+
+  /* Spacing */
+  --spacing-xs: 6px;
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing-lg: 40px;
+
+  /* Heading Colors */
+  --heading-h2: #9fd4c0;           /* soft mint */
+  --heading-h3: #e2b57a;           /* candle amber — the warm note */
+}
